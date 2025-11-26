@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+nome = "fiap_pyspark_trabalho_final"
+versao = "0.1.0"
+descricao = "Trabalho final - Data Engineering Programming"
+autores = [
+    { nome = "Endriu Silveira", RM = "363991" },
+    { nome = "Everson Carmo", RM = "364958" },
+    { nome = "Ivonete Romano", RM = "363632" },
+    { nome = "Richard Gomes", RM = "361301" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
